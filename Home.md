@@ -1,1 +1,1 @@
-Welcome to the pythonexamples wiki!
+Learn by examples
