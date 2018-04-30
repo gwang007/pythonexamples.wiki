@@ -14,7 +14,7 @@ We start from simple queries to more complex queries of the CSV file.
 * `sydney_temp_high_2.py': This script can find out for each month, which year has the highest temperature and what the temperature is.
 
 # Visualize the data
-We can use [Matplotlib ](https://matplotlib.org/) to generate some simple diagrams about the temperature data. You need to install the Matplotlib packages through pip or your Python IDE.
+We can use [Matplotlib ](https://matplotlib.org/) to generate some simple diagrams about the temperature data in the example. Note that you may need to install the Matplotlib packages through pip or your Python IDE.
 `sydney_temp_diagram.py`: Generates a diagram about the highest temperature changes from 2011 to 2017 and a diagram about the monthly highest temperature in 2016 and 2017.
 ![](https://github.com/gwang007/pythonexamples/blob/master/high_temp_in_January.png)
 ![](https://github.com/gwang007/pythonexamples/blob/master/high_temp_compare.png)
