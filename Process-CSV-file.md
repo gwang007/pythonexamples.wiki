@@ -10,4 +10,5 @@ The screenshot below shows how to get the monthly statistics of the highest temp
 
 # Write the Python code
 We start from simple queries to more complex queries of the CSV file.
-* `sydney_temp_high.py`: This file can identify which year has the highest temperature in January. 
+* `sydney_temp_high.py`: This script can identify which year has the highest temperature in January. 
+* `sydney_temp_high_2.py': This script can find out for each month, which year has the highest temperature and what the temperature is.
