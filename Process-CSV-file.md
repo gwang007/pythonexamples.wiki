@@ -8,3 +8,6 @@ The screenshot below shows how to get the monthly statistics of the highest temp
 4. Unzip the downloaded file and you can see there are two CSV files in the folder. 
 5. What we want is the highest temperature in every month since 1859. We rename the first CSV file to something like `sydney_weather_high.csv`. Move this renamed file to your Python project folder along with your Python file.
 
+# Write the Python code
+We start from simple queries to more complex queries of the CSV file.
+* sydney_temp_high.py: This file can identify which year has the highest temperature in January. 
