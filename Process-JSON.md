@@ -11,4 +11,11 @@ To generate the report, we are going to use pygal and its [world map module](htt
 We use the pygal package to generate the world map of CPI by country. Here's the SVG file.
 ![](https://github.com/gwang007/pythonexamples/blob/master/process_json/world_cpi.svg)
 
+# Another example
+This example processes another CPI JSON file and generates graphical report based on it.
+## Get the JSON file
+We can also get the CPI JSON files from [Transparency International website](https://www.transparency.org/research/cpi/overview). Data of 2015 can be obtained [here](https://www.transparency.org/assets/data/cpi2015/cpi-data.json).
+
+## Process the file
+The cpi_new.py pulls data from the JSON file and generates a world map of CPI by country. Below is the result SVG file:
 
