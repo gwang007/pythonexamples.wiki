@@ -19,3 +19,4 @@ We can also get the CPI JSON files from [Transparency International website](htt
 ## Process the file
 The cpi_new.py pulls data from the JSON file and generates a world map of CPI by country. Below is the result SVG file:
 
+![](https://github.com/gwang007/pythonexamples/blob/master/process_json/world_cpi_new.svg)
