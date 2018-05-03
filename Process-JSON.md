@@ -9,6 +9,6 @@ To generate the report, we are going to use pygal and its [world map module](htt
 
 # Visualize the report
 We use the pygal package to generate the world map of CPI by country. Here's the SVG file.
-
+![](https://github.com/gwang007/pythonexamples/blob/master/process_json/world_cpi.svg)
 
 
