@@ -19,7 +19,6 @@ Now you can use Python to query the object which is essentially a Python diction
 
 # Visualize the result
 We can use Pygal to visualise the result in graphics with different styles. The results are below:
-https://github.com/gwang007/pythonexamples/blob/master/process_api/python_repos.svg
-https://github.com/gwang007/pythonexamples/blob/master/process_api/bar_descriptions.svg
-
+![](https://github.com/gwang007/pythonexamples/blob/master/process_api/python_repos.svg)
+![](https://github.com/gwang007/pythonexamples/blob/master/process_api/bar_descriptions.svg)
 
