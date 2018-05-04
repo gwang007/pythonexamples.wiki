@@ -6,7 +6,8 @@ We want to find the results of repositories written in Python with stars over 30
 
 We come up with the endpoint to perform the query:`https://api.github.com/search/repositories?q=language:python+stars:>30000&sort=stars`
 
-You can use your web browser or API development application such as Postman to make the call and get response (JSON file) immediately. 
+You can use your web browser or API development application such as Postman to make the call and get response (JSON file) immediately. See screenshot below:
+![](https://github.com/gwang007/pythonexamples/blob/master/process_api/api_result.jpg)
 
 # Define a response object
 We can use `requests` to pull information from the response. Requests is a Python HTTP library and you need to install it separately. 
