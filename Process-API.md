@@ -15,7 +15,7 @@ We can use `requests` to pull information from the response. Requests is a Pytho
 `r = requests.get(url)`
 
 # Query the object
-Now you can use Python to query the object which is essentially a Python dictionary. 
+Now we can use Python to query the object which is essentially a Python dictionary. 
 
 # Visualize the result
 We can use Pygal to visualise the result in graphics with different styles. The results are below:
