@@ -18,6 +18,8 @@ We can use `requests` to pull information from the response. Requests is a Pytho
 Now you can use Python to query the object which is essentially a Python dictionary. 
 
 # Visualize the result
-We can use Pygal to visualise the result in graphics with different styles.
+We can use Pygal to visualise the result in graphics with different styles. The results are below:
+https://github.com/gwang007/pythonexamples/blob/master/process_api/python_repos.svg
+https://github.com/gwang007/pythonexamples/blob/master/process_api/bar_descriptions.svg
 
 
